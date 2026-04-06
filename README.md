@@ -1,0 +1,2 @@
+# AI-companion
+founding support
